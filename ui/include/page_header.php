@@ -151,6 +151,7 @@ if ($page['type'] == PAGE_TYPE_HTML) {
 		}
 	}
 	$pageHeader->addCssFile('assets/styles/'.$theme.'.css');
+	$pageHeader->addCssFile('assets/styles/brand.css');
 
 	if ($page['file'] == 'sysmap.php') {
 		$pageHeader->addCssFile('imgstore.php?css=1&output=css');

@@ -805,10 +805,16 @@ function makeLogo(int $type): ?CTag {
 		LOGO_TYPE_SIDEBAR_COMPACT => ZBX_STYLE_ZABBIX_SIDEBAR_LOGO_COMPACT
 	];
 
+	static $brand_logo_classes = [
+		LOGO_TYPE_NORMAL => 'brand-logo',
+		LOGO_TYPE_SIDEBAR => 'brand-logo-sidebar',
+		LOGO_TYPE_SIDEBAR_COMPACT => 'brand-logo-sidebar-compact'
+	];
+
 	$brand_logo = CBrandHelper::getLogo($type);
 
 	if ($brand_logo !== null) {
-		return (new CImg($brand_logo));
+		return (new CImg($brand_logo))->addClass($brand_logo_classes[$type]);
 	}
 	else {
 		return (new CDiv())->addClass($zabbix_logo_classes[$type]);
