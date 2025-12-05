@@ -1,0 +1,72 @@
+/* Custom branding CSS for OlaTech logo */
+
+/* Main logo */
+img.brand-logo {
+  max-width: 200px !important;
+  max-height: 100px !important;
+  width: 200px !important;
+  height: auto !important;
+  background: none !important;
+}
+
+/* Sidebar logo - catch all img in sidebar */
+.sidebar .logo .sidebar-logo {
+  max-width: 70px !important;
+  max-height: 20px !important;
+  width: 70px !important;
+  height: auto !important;
+  background: none !important;
+  display: block !important;
+}
+
+.sidebar .logo .sidebar-logo img {
+  max-width: 70px !important;
+  max-height: 20px !important;
+  width: 70px !important;
+  height: auto !important;
+  background: none !important;
+  display: block !important;
+  object-fit: contain !important;
+}
+
+/* More specific rule for brand sidebar logo */
+img.brand-logo-sidebar {
+  max-width: 70px !important;
+  max-height: 20px !important;
+  width: 70px !important;
+  height: auto !important;
+  background: none !important;
+  display: block !important;
+  object-fit: contain !important;
+}
+
+/* Sidebar compact logo - catch all img in compact sidebar */
+.sidebar .logo .sidebar-logo-compact {
+  max-width: 24px !important;
+  max-height: 24px !important;
+  width: 24px !important;
+  height: auto !important;
+  background: none !important;
+  display: block !important;
+}
+
+.sidebar .logo .sidebar-logo-compact img {
+  max-width: 24px !important;
+  max-height: 24px !important;
+  width: 24px !important;
+  height: auto !important;
+  background: none !important;
+  display: block !important;
+  object-fit: contain !important;
+}
+
+/* More specific rule for brand sidebar compact logo */
+img.brand-logo-sidebar-compact {
+  max-width: 24px !important;
+  max-height: 24px !important;
+  width: 24px !important;
+  height: auto !important;
+  background: none !important;
+  display: block !important;
+  object-fit: contain !important;
+}
